@@ -1,0 +1,26 @@
+{
+  "name": "osumare-task-management-api",
+  "version": "1.0.0",
+  "description": "Task Management REST API built with Node.js and Express.js for the Osumare Marketing Solutions Backend Development Internship Assignment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "task-management",
+    "crud",
+    "internship-assignment"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
